@@ -5,7 +5,7 @@
 
 ## التحميل
 
-**[⬇ حمّل KhademSetup.exe](https://github.com/basharessam11/khadem/raw/main/dist/KhademSetup.exe)** — ملف واحد، هو نفسه
+**[⬇ حمّل KhademSetup.exe](https://github.com/basharessam11/khadem/releases/latest/download/KhademSetup.exe)** — ملف واحد، هو نفسه
 برنامج التثبيت والبرنامج. محتاج Windows 10 أو 11 (فيه .NET Framework 4.8 جاهز). لو الويندوز طلّع تحذير SmartScreen
 دوس «More info» ثم «Run anyway» (الملف مش موقّع رقمياً).
 
