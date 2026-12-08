@@ -1,0 +1,10 @@
+# test run output (tests\run-tests.ps1 builds and runs here when KHADEM_TEST_ENV isn't set)
+tests/env/
+
+# compiler / editor leftovers
+*.pdb
+obj/
+bin/
+.vs/
+*.user
+*.log
