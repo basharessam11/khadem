@@ -3,6 +3,14 @@
 برنامج زي XAMPP بس بتاعك: Nginx + PHP (أي إصدار) + MariaDB/MySQL + phpMyAdmin + Composer،
 مقفول بكلمة مرور، وبيقدر يقفل ملفات مشاريعك علشان محدش يفتحها أو ينسخها أو يعدّل فيها.
 
+## التحميل
+
+**[⬇ حمّل KhademSetup.exe](https://github.com/basharessam11/khadem/raw/main/dist/KhademSetup.exe)** — ملف واحد، هو نفسه
+برنامج التثبيت والبرنامج. محتاج Windows 10 أو 11 (فيه .NET Framework 4.8 جاهز). لو الويندوز طلّع تحذير SmartScreen
+دوس «More info» ثم «Run anyway» (الملف مش موقّع رقمياً).
+
+عاوز تبنيه بنفسك؟ شغّل `build.ps1` في PowerShell وهيطلع `dist\KhademSetup.exe` من غير ما تنزّل أي حاجة.
+
 ## التثبيت
 
 1. شغّل `dist\KhademSetup.exe` من أي مكان (مثلاً من التنزيلات).
